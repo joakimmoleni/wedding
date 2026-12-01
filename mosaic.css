@@ -1,0 +1,36 @@
+.sj-mosaic {
+  display: grid;
+  width: 100%;
+  gap: 2px;
+  background: var(--paper, #f6f3ec);
+}
+.sj-mosaic__track {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  min-height: 0;
+}
+.sj-mosaic figure {
+  flex: 1 1 0;
+  min-height: 0;
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  background: #e2ded5;
+}
+.sj-mosaic img {
+  position: absolute;
+  display: block;
+  width: 100%;
+  height: 108%;
+  top: -4%;
+  object-fit: cover;
+  transform: translateY(var(--drift, 0%));
+}
+@media (max-width: 660px) {
+  .sj-mosaic, .sj-mosaic__track { gap: 1px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sj-mosaic img { top: 0; height: 100%; transform: none; }
+}
