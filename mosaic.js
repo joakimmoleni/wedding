@@ -6,9 +6,15 @@
     root.replaceChildren(wall);
 
     const entries = photos.filter(photo => photo && photo.src).map((photo, index) => {
-      const frame = document.createElement('figure');
+      const frame = document.createElement('a');
+      frame.href = photo.src;
+      frame.dataset.index = index;
+      frame.setAttribute('aria-label', 'Visa bild ' + (index + 1) + '. ' + photo.alt);
       const image = document.createElement('img');
-      image.src = photo.src;
+      image.addEventListener('error', () => {
+        image.hidden = true;
+        frame.textContent = 'Visa bild ' + (index + 1);
+      }, { once: true });
       image.alt = photo.alt || '';
       image.decoding = 'async';
       image.loading = index < 5 ? 'eager' : 'lazy';
@@ -18,6 +24,7 @@
         image.height = photo.h;
       }
       frame.append(image);
+      image.src = photo.src;
 
       const portrait = photo.h > photo.w;
       const ratio = photo.w && photo.h ? photo.h / photo.w : 0.8;
@@ -40,6 +47,7 @@
     }, { rootMargin: '32px' });
 
     function arrange() {
+      const focused = wall.contains(document.activeElement) ? document.activeElement : null;
       if (!entries.length) return;
       const count = Math.min(entries.length, narrow.matches ? 2 : 3);
       const tracks = Array.from({ length: count }, () => {
@@ -58,6 +66,7 @@
       wall.style.aspectRatio = count + ' / ' + (total / count);
       wall.style.gridTemplateColumns = 'repeat(' + count + ', minmax(0, 1fr))';
       wall.replaceChildren(...tracks.map(track => track.node));
+      focused?.focus({ preventScroll: true });
       queuePaint();
     }
 

@@ -1,16 +1,73 @@
 <!doctype html>
-<html lang="sv"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#f6f3ec">
-<title>Sara &amp; Joakim · 10 oktober 2026</title>
-<link rel="icon" href="favicon.svg">
-<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="mosaic.css">
-<script defer src="photos.js"></script><script defer src="mosaic.js"></script><script defer src="site.js"></script>
-</head><body>
-<a class="skip" href="#foton">Till fotografierna</a>
-<header class="head"><div class="names"><h1>Sara <i>&amp;</i> Joakim</h1><p>10 oktober 2026 <span>·</span> <span class="place">Södertuna slott</span></p></div>
-<div class="actions"><a class="original" href="inbjudan/">Inbjudan</a><a class="give" href="https://docs.google.com/forms/d/e/1FAIpQLSf8S1nZ2AaUv7sv4cvmULrvY9DPkshBnghOD1oqje2TWmzbDQ/viewform">Lämna bilder <span aria-hidden="true">↗</span></a></div></header>
-<main id="foton" tabindex="-1" aria-label="Fotografier från bröllopet"></main>
-<footer><div><h2>Tack för att ni var med.</h2><p>Har du bilder eller filmer från dagen? Vi vill gärna se dem. Logga in med Google för att skicka upp till 10 filer åt gången. Vi väljer vilka bilder som visas här.</p></div><div class="foot-actions"><a class="give" href="https://docs.google.com/forms/d/e/1FAIpQLSf8S1nZ2AaUv7sv4cvmULrvY9DPkshBnghOD1oqje2TWmzbDQ/viewform">Lämna bilder och filmer <span aria-hidden="true">↗</span></a><a class="original" href="inbjudan/">Vår bröllopsinbjudan</a></div></footer>
-<noscript>Aktivera JavaScript för att visa bildmosaiken.</noscript>
-</body></html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#f6f3ec">
+  <title>Sara &amp; Joakim · 10 oktober 2026</title>
+  <meta name="description" content="Tack för att ni var med! Se bilder från vårt bröllop på Södertuna slott och skicka gärna era egna bilder och filmer.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="mosaic.css?v=2">
+  <script defer src="photos.js"></script>
+  <script defer src="mosaic.js?v=2"></script>
+  <script defer src="site.js?v=2"></script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <g id="sprig" fill="currentColor">
+        <path d="M2 19Q28 22 60 7M24 19Q16 17 10 11M39 15Q33 12 30 7M40 15Q47 15 53 18" fill="none" stroke="currentColor"/>
+        <path d="M16 15Q6 16 1 7Q11 8 16 15M28 18Q24 8 18 6Q17 14 28 18M34 12Q26 10 26 1Q33 5 34 12M43 14Q44 6 50 3Q51 10 43 14M51 11Q57 3 65 5Q60 11 51 11M44 16Q53 14 60 21Q50 21 44 16M35 16Q30 25 21 25Q26 18 35 16M18 19Q11 25 5 23Q10 19 18 19"/>
+      </g>
+      <g id="camera" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+        <path d="M4 7h3l2-3h6l2 3h3a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z"/>
+        <circle cx="12" cy="13" r="4"/>
+      </g>
+    </defs>
+  </svg>
+  <a class="skip" href="#foton">Till fotografierna</a>
+  <a class="skip" href="#skicka">Om att skicka bilder</a>
+  <header id="start">
+    <div class="names">
+      <h1>Sara <i>&amp;</i> Joakim</h1>
+      <p><time datetime="2026-10-10">10 oktober 2026</time> · Södertuna slott</p>
+    </div>
+    <p class="thanks">
+      <svg viewBox="0 0 66 26" aria-hidden="true"><use href="#sprig"/></svg>
+      Tack för att ni var med!
+      <svg viewBox="0 0 66 26" aria-hidden="true"><use href="#sprig"/></svg>
+    </p>
+    <div class="send">
+      <a class="give" aria-describedby="login" href="https://docs.google.com/forms/d/e/1FAIpQLSf8S1nZ2AaUv7sv4cvmULrvY9DPkshBnghOD1oqje2TWmzbDQ/viewform"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#camera"/></svg>Skicka bilder och filmer</a>
+      <small id="login">Du behöver logga in med Google</small>
+    </div>
+  </header>
+  <main id="foton" tabindex="-1" aria-label="Fotografier från bröllopet">
+    <p class="fallback">Ser du inga bilder? <a href="./">Ladda om sidan</a> eller kontrollera att JavaScript är aktiverat.</p>
+  </main>
+  <footer id="skicka">
+    <h2>Vad såg du som vi missade?</h2>
+    <p>Ett skratt vid bordet, en filmsnutt från dansgolvet eller en suddig selfie på väg hem. Vi vill gärna se det också!</p>
+    <a class="give" aria-describedby="instructions" href="https://docs.google.com/forms/d/e/1FAIpQLSf8S1nZ2AaUv7sv4cvmULrvY9DPkshBnghOD1oqje2TWmzbDQ/viewform"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#camera"/></svg>Skicka bilder och filmer</a>
+    <p id="instructions">Logga in med Google och välj upp till 10 filer åt gången. De går direkt till oss. Vi väljer själva vad som visas här.</p>
+    <p>Inget Google-konto? Skicka gärna direkt till någon av oss.</p>
+    <nav><a href="inbjudan/">Se vår inbjudan igen</a><a href="#start">Till toppen ↑</a></nav>
+  </footer>
+  <dialog aria-label="Bildvisning">
+    <button class="close" type="button" aria-label="Stäng bildvisningen" autofocus>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg>
+    </button>
+    <div class="stage">
+      <img alt="" draggable="false">
+      <p role="alert" hidden>Bilden kunde inte visas.</p>
+    </div>
+    <div class="controls">
+      <button type="button" class="prev" aria-label="Föregående bild"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <output aria-live="polite"></output>
+      <button type="button" class="next" aria-label="Nästa bild"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>
