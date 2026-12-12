@@ -20,6 +20,7 @@ PHOTOS = (
 PHOTOS_SHA256 = "1737e8fc2a487d7be410fbfeabe73396dc7f0551272e4dd889d4de9813ac188b"
 SITE_FILES = (
     "CNAME", "favicon.svg", "index.html", "inbjudan/index.html", "mosaic.css",
+    "skicka/index.html", "skicka/send.css", "skicka/send.js",
     "mosaic.js", "photos.js", "sara-joakim.png", "site.js", "style.css",
 )
 PHOTO_PATH = re.compile(r"photos/[a-z0-9-]+\.jpg")
