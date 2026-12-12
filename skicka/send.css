@@ -1,0 +1,27 @@
+[hidden] { display: none }
+.back { display: inline-block; margin: 4px 3vw; padding: 16px 6px; font-size: .9rem }
+main { width: min(92%, 590px); margin: clamp(8px, 5vh, 68px) auto 40px; text-align: center; line-height: 1.5 }
+.prints { display: flex; justify-content: center; margin-bottom: clamp(30px, 5vh, 48px) }
+.prints img { width: 31%; aspect-ratio: 1.48; object-fit: cover; background: white; padding: 1%; box-shadow: 0 4px 12px #34250a25 }
+.prints img:first-child { transform: rotate(-9deg) translateY(7%) }
+.prints img:last-child { transform: rotate(9deg) translateY(7%) }
+.prints img:nth-child(2) { z-index: 1; margin: 0 -3%; transform: rotate(-2deg) }
+h1 { font-size: clamp(32px, 8.6vw, 60px); text-wrap: balance }
+.intro { margin: 16px auto 24px; text-wrap: pretty; color: var(--detail) }
+section { padding: 20px 0; border-block: 1px solid #ccc9be }
+#limits { text-wrap: balance }
+#limits, .other, ul { font-size: .91rem }
+button { border: 0 }
+button:disabled { cursor: progress; opacity: .8 }
+.give { margin-top: 14px; min-height: 50px; padding-inline: 24px }
+small { display: block; margin: 14px auto 0; text-wrap: balance }
+ul { padding: 0; margin: 0; list-style: none }
+ul:not(:empty) { margin-top: 12px }
+li { display: flex; gap: 12px; align-items: baseline; padding: 8px; border-bottom: 1px solid #ddd9ce; text-align: left }
+li span { flex: 1; overflow-wrap: anywhere }
+li strong { max-width: 53%; text-align: right; color: var(--olive) }
+li.error strong { color: #983d1c }
+#message:not(:empty) { margin: 16px 0 0; text-wrap: balance }
+#clear { background: none; text-decoration: underline; text-underline-offset: .25em; padding: 14px }
+.other { max-width: 46ch; margin: 22px auto; color: var(--detail); text-wrap: balance }
+.sign { font: italic 26px var(--serif); color: var(--olive) }
