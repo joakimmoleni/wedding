@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sara &amp; Joakim — Bröllopsinbjudan</title>
   <meta name="robots" content="noindex,nofollow">
-  <meta property="og:title" content="Sara & Joakim — 10 Oktober 2026">
+  <meta property="og:title" content="Sara &amp; Joakim — 10 oktober 2026">
   <meta property="og:description" content="Bröllopsinbjudan till den 10 oktober 2026. OSA är stängt.">
   <meta property="og:image" content="https://moleni.se/sara-joakim.png">
   <meta property="og:url" content="https://moleni.se/inbjudan/">
@@ -130,13 +130,6 @@
       font-weight: 500;
       transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     }
-    nav .btn-nav:hover {
-      background: var(--gold);
-      color: #fff;
-      box-shadow: 0 4px 16px rgba(201,169,110,0.3);
-      transform: translateY(-1px);
-    }
-
     /* === HERO === */
     .hero {
       min-height: 100vh;
@@ -206,7 +199,7 @@
     }
     .hero-venue {
       font-family: 'Dancing Script', cursive;
-      color: var(--terracotta);
+      color: #855233;
       font-size: 26px;
       margin-top: 16px;
     }
@@ -232,35 +225,6 @@
       transform: translateY(-4px);
       box-shadow: 0 24px 64px rgba(44,33,24,0.12), 0 0 0 1px rgba(201,169,110,0.2);
     }
-    .hero-badge {
-      position: absolute;
-      bottom: 30px;
-      left: -40px;
-      width: 130px;
-      height: 130px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--terracotta), var(--gold));
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 16px;
-      box-shadow: 0 8px 24px rgba(218,175,147,0.4);
-      animation: floatBadge 4s ease-in-out infinite;
-    }
-    @keyframes floatBadge {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-6px); }
-    }
-    .hero-badge span {
-      color: #fff;
-      font-size: 11px;
-      line-height: 1.5;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      font-weight: 400;
-    }
-
     /* === WAVE DIVIDERS === */
     .wave-divider {
       width: 100%;
@@ -340,7 +304,7 @@
       font-weight: 300;
     }
 
-    /* === BOTTOM / COUNTDOWN SECTION === */
+    /* === ALBUM SECTION === */
     .bottom-section {
       background: var(--blush-light);
       padding: 100px 80px;
@@ -387,7 +351,7 @@
       color: var(--terracotta);
     }
 
-    .countdown-card {
+    .album-card {
       width: 340px;
       flex-shrink: 0;
       background: linear-gradient(180deg, var(--sage) 0%, #b8c89a 100%);
@@ -397,66 +361,32 @@
       box-shadow: var(--shadow-lg);
       transition: transform 0.4s ease;
     }
-    .countdown-card:hover {
+    .album-card:hover {
       transform: translateY(-4px);
     }
-    .countdown-card .label {
+    .album-card .label {
       font-size: 10px;
       letter-spacing: 0.2em;
       text-transform: uppercase;
       font-weight: 500;
       margin-bottom: 12px;
     }
-    .countdown-card .ornament {
+    .album-card .ornament {
       font-size: 22px;
       color: #8a9480;
       margin-bottom: 28px;
     }
-    .countdown {
-      display: flex;
-      justify-content: center;
-      gap: 16px;
-      margin-bottom: 36px;
-    }
-    .countdown-item {
-      text-align: center;
-    }
-    .countdown-item .num {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 36px;
-      font-weight: 600;
-      display: block;
-      line-height: 1;
-    }
-    .countdown-item .unit {
-      font-size: 8px;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      margin-top: 6px;
-      display: block;
-      font-weight: 500;
-    }
-    .btn-osa {
+    .album-link {
       display: inline-block;
-      background: linear-gradient(135deg, var(--terracotta), var(--gold));
-      color: #fff;
-      border: none;
+      background: #394531;
+      color: white;
       border-radius: 50px;
-      padding: 14px 32px;
-      font-size: 12px;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
+      padding: 14px 22px;
+      font-size: 14px;
       font-weight: 500;
-      cursor: pointer;
       text-decoration: none;
-      transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-      box-shadow: 0 4px 16px rgba(218,175,147,0.3);
     }
-    .btn-osa:hover {
-      background: linear-gradient(135deg, #c4956d, #b8944e);
-      transform: translateY(-2px);
-      box-shadow: 0 8px 28px rgba(218,175,147,0.45);
-    }
+    .album-link:hover { background: #242d1f; }
 
     /* === MAP SECTION === */
     .map-section {
@@ -908,65 +838,6 @@
       font-weight: 300;
     }
 
-    /* === ENTRANCE LOADER === */
-    .entrance-overlay {
-      position: fixed;
-      top: 0; left: 0; right: 0; bottom: 0;
-      z-index: 99999;
-      background: var(--cream);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-direction: column;
-      gap: 20px;
-      transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94), visibility 0.8s;
-    }
-    .entrance-overlay.fade-out {
-      opacity: 0;
-      visibility: hidden;
-    }
-    .entrance-monogram {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 64px;
-      font-weight: 300;
-      letter-spacing: 0.08em;
-      color: var(--dark);
-      opacity: 0;
-      transform: scale(0.8);
-      animation: entranceReveal 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.2s forwards;
-    }
-    .entrance-monogram .entrance-amp {
-      font-style: italic;
-      background: linear-gradient(135deg, var(--terracotta), var(--gold));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-      margin: 0 8px;
-    }
-    .entrance-line {
-      width: 0;
-      height: 1px;
-      background: linear-gradient(to right, transparent, var(--gold), transparent);
-      animation: entranceLine 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.8s forwards;
-    }
-    .entrance-date {
-      font-size: 11px;
-      letter-spacing: 0.3em;
-      text-transform: uppercase;
-      color: #999;
-      opacity: 0;
-      animation: entranceFade 0.8s ease 1.2s forwards;
-    }
-    @keyframes entranceReveal {
-      to { opacity: 1; transform: scale(1); }
-    }
-    @keyframes entranceLine {
-      to { width: 80px; }
-    }
-    @keyframes entranceFade {
-      to { opacity: 1; }
-    }
-
     /* === ANIMATIONS === */
     @keyframes fadeInUp {
       from { opacity: 0; transform: translateY(30px); }
@@ -1037,7 +908,7 @@
     nav.nav-open .nav-hamburger span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
 
     /* === RESPONSIVE === */
-    @media (max-width: 768px) {
+    @media (max-width: 1000px) {
       nav {
         flex-wrap: wrap;
         padding: 0 16px;
@@ -1083,7 +954,6 @@
       .hero-names { font-size: 52px; }
       .hero-names .amp { font-size: 40px; }
       .arch-photo { width: 200px; height: 280px; border-radius: 100px 100px 0 0; }
-      .hero-badge { left: auto; right: -16px; bottom: 16px; width: 110px; height: 110px; }
 
       .info-cards { flex-direction: column; padding: 0 24px; gap: 40px; }
       .info-card { padding: 0 8px; }
@@ -1092,7 +962,7 @@
       .bottom-section { padding: 60px 24px; }
       .bottom-inner { flex-direction: column; gap: 40px; align-items: center; }
       .bottom-left .serif-large { font-size: 44px; }
-      .countdown-card { width: 100%; max-width: 320px; }
+      .album-card { width: 100%; max-width: 320px; }
 
       .map-section { padding: 60px 24px; }
       .map-container { grid-template-columns: 1fr; padding: 0; }
@@ -1114,10 +984,9 @@
     }
 
     @media (max-width: 480px) {
+      .speeches-section h2, .gifts-section h2 { padding: 0; font-size: 25px; }
       .hero-names { font-size: 40px; }
       .hero-names .amp { font-size: 30px; }
-      .countdown { gap: 10px; }
-      .countdown-item .num { font-size: 28px; }
     }
 
     /* =============================================
@@ -1181,19 +1050,6 @@
       transform: translateX(0);
     }
 
-    /* === COUNTDOWN FLIP === */
-    .countdown-item .num {
-      display: inline-block;
-    }
-    .countdown-item .num.flip {
-      animation: digitFlip 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    }
-    @keyframes digitFlip {
-      0% { transform: translateY(0) scale(1); opacity: 1; }
-      35% { transform: translateY(-6px) scale(1.08); opacity: 0.5; }
-      100% { transform: translateY(0) scale(1); opacity: 1; }
-    }
-
     /* === NAV SMOOTH UNDERLINES === */
     .nav-links a:not(.btn-nav) {
       position: relative;
@@ -1225,13 +1081,6 @@
     }
     .arch-photo {
       transition: transform 0.12s ease-out, box-shadow 0.5s ease;
-    }
-
-    /* === MAGNETIC BUTTONS === */
-    @supports (translate: 0 0) {
-      nav .btn-nav, .btn-osa {
-        translate: 0 0;
-      }
     }
 
     /* === FLOATING BOTANICALS === */
@@ -1268,28 +1117,8 @@
       50% { transform: translateY(-14px) rotate(4deg); }
     }
 
-    /* === ENHANCED ENTRANCE === */
-    .entrance-overlay { overflow: hidden; }
-    .entrance-ring {
-      position: absolute;
-      width: 100px;
-      height: 100px;
-      border-radius: 50%;
-      border: 1px solid var(--gold);
-      opacity: 0;
-      animation: entranceRingPulse 2s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.6s forwards;
-    }
-    .entrance-ring:nth-child(2) {
-      animation-delay: 1.0s;
-    }
-    @keyframes entranceRingPulse {
-      0% { opacity: 0; transform: scale(0.3); }
-      30% { opacity: 0.5; }
-      100% { opacity: 0; transform: scale(3); }
-    }
-
     /* === SCROLL PROGRESS MOBILE === */
-    @media (max-width: 768px) {
+    @media (max-width: 1000px) {
       .botanical { display: none; }
       .nav-links a:not(.btn-nav)::after { display: none; }
     }
@@ -1303,45 +1132,60 @@
       }
       html { scroll-behavior: auto; }
       .hero-names { animation: none; background-position: 0% center; }
-      .hero-badge { animation: none; }
       .hero-left > * { opacity: 1; animation: none; }
       .hero-left, .hero-right { opacity: 1; animation: none; }
       .reveal { opacity: 1; transform: none; }
-      .entrance-overlay { display: none; }
       .botanical { display: none; }
       .scroll-progress { display: none; }
       .timeline .timeline-item { opacity: 1; transform: none; }
       .timeline::before { height: calc(100% - 16px) !important; }
     }
-    .osa-closed { cursor: default; pointer-events: none; }
+    h2 { overflow-wrap: anywhere; hyphens: auto; }
+    section[id] { scroll-margin-top: 85px; }
+    .album-back {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-weight: 600;
+      letter-spacing: .08em;
+    }
+    .logo { text-decoration: none; color: var(--dark); }
+    .nav-links, .album-back { white-space: nowrap; }
+    @media (min-width: 1001px) and (max-width: 1200px) {
+      nav, nav.scrolled { padding-inline: 90px 20px; }
+      nav, .nav-links { gap: 18px; }
+    }
+    @media (max-width: 1000px) {
+      nav, nav.scrolled { padding: 0 16px; gap: 0 18px; transition: none; }
+      .nav-hamburger { width: 44px; }
+      .nav-links { max-height: calc(100dvh - 60px); overflow-y: auto; }
+      .nav-links { padding-left: 12px; }
+      .hero { min-height: auto; }
+    }
   </style>
+  <noscript><style>
+    .reveal, .timeline .timeline-item { opacity: 1; transform: none; }
+    .nav-hamburger { display: none; }
+  </style></noscript>
 </head>
 <body>
 
   <!-- Scroll Progress -->
   <div class="scroll-progress" id="scrollProgress"></div>
 
-  <!-- Entrance Loader -->
-  <div class="entrance-overlay" id="entrance">
-    <div class="entrance-ring"></div>
-    <div class="entrance-ring"></div>
-    <div class="entrance-monogram">S <span class="entrance-amp">&</span> J</div>
-    <div class="entrance-line"></div>
-    <p class="entrance-date">10 Oktober 2026</p>
-  </div>
-
   <!-- Logo -->
-  <div class="logo">
+  <a class="logo" href="../" aria-label="Till bröllopsbilderna">
     <span class="logo-monogram">S <span class="logo-amp">&amp;</span> J</span>
-  </div>
+  </a>
 
   <!-- Navigation -->
   <nav>
-    <button class="nav-hamburger" aria-label="Meny">
+    <a class="album-back" href="../">← Bröllopsbilder</a>
+    <button class="nav-hamburger" aria-label="Meny" aria-expanded="false" aria-controls="sections">
       <span></span><span></span><span></span>
     </button>
-    <div class="nav-links">
-      <a href="#hem">Hem</a>
+    <div class="nav-links" id="sections">
+      <a href="#hem">Inbjudan</a>
       <a href="#schema">Schema</a>
       <a href="#vigseln">Vigseln</a>
       <a href="#resa">Resa & Boende</a>
@@ -1353,22 +1197,19 @@
   <!-- Hero Section -->
   <section class="hero" id="hem">
     <div class="hero-left">
-      <p class="hero-label">Välkommen till vigseln mellan</p>
-      <div class="hero-names">
+      <p class="hero-label">Så här såg vår inbjudan ut</p>
+      <h1 class="hero-names">
         <span>Sara</span>
         <span class="amp">&amp;</span>
         <span>Joakim</span>
-      </div>
+      </h1>
       <div class="hero-separator"></div>
-      <p class="hero-date">10 Oktober 2026</p>
+      <p class="hero-date">10 oktober 2026</p>
       <p class="hero-venue">Dillnäs kyrka 13.00</p>
       <p class="hero-heart">♡</p>
     </div>
     <div class="hero-right">
       <div class="arch-photo"></div>
-      <div class="hero-badge">
-        <span>Vi längtar efter att fira med er! ♡</span>
-      </div>
     </div>
 
     <!-- Floating Botanicals -->
@@ -1507,7 +1348,7 @@
       <h2 class="reveal">Resa & Boende</h2>
       <!-- Södertuna Slott illustration -->
       <div class="reveal" style="text-align:center;margin-bottom:36px;opacity:0.6">
-        <svg viewBox="0 0 400 100" xmlns="http://www.w3.org/2000/svg" style="width:280px;height:auto" fill="none" stroke="var(--dark)" stroke-width="0.8">
+        <svg viewBox="0 0 400 100" xmlns="http://www.w3.org/2000/svg" style="width:280px;max-width:100%;height:auto" fill="none" stroke="var(--dark)" stroke-width="0.8">
           <!-- Main building -->
           <rect x="120" y="45" width="160" height="50" rx="1"/>
           <!-- Windows -->
@@ -1699,38 +1540,19 @@ Festlokalen ligger i ett gammalt stall och golvet är därför bitvis ojämnt oc
     </svg>
   </div>
 
-  <!-- Bottom Section with Countdown -->
+  <!-- Tillbaka till bilderna -->
   <section class="bottom-section" id="osa">
     <div class="bottom-inner">
       <div class="bottom-left reveal">
-        <p class="script-large">Vi kan knappt</p>
-        <p class="serif-large">Vänta!</p>
-        <p class="heart">♡</p>
-        <p class="body-text">Den här dagen betyder allt och vi är så glada att få dela den med våra favoritmänniskor – er!</p>
+        <p class="script-large">Tack för att ni</p>
+        <p class="serif-large">var med!</p>
+        <p class="heart" aria-hidden="true">♡</p>
         <p class="signature">Sara &amp; Joakim</p>
       </div>
-      <div class="countdown-card reveal reveal-delay-2">
-        <p class="label">Nedräkning till vår dag</p>
-        <p class="ornament">~ ∿ ~</p>
-        <div class="countdown" id="countdown">
-          <div class="countdown-item">
-            <span class="num" id="cd-days">000</span>
-            <span class="unit">Dagar</span>
-          </div>
-          <div class="countdown-item">
-            <span class="num" id="cd-hours">00</span>
-            <span class="unit">Timmar</span>
-          </div>
-          <div class="countdown-item">
-            <span class="num" id="cd-mins">00</span>
-            <span class="unit">Minuter</span>
-          </div>
-          <div class="countdown-item">
-            <span class="num" id="cd-secs">00</span>
-            <span class="unit">Sekunder</span>
-          </div>
-        </div>
-        <span class="btn-osa osa-closed">OSA stängt</span>
+      <div class="album-card reveal reveal-delay-2">
+        <p class="label">10 oktober 2026</p>
+        <p class="ornament" aria-hidden="true">~ ∿ ~</p>
+        <a class="album-link" href="../">Se bröllopsbilderna</a>
       </div>
     </div>
   </section>
@@ -1747,10 +1569,6 @@ Festlokalen ligger i ett gammalt stall och golvet är därför bitvis ojämnt oc
   <footer>
     <p class="footer-names">Sara & Joakim</p>
     <p class="footer-date">10 · 10 · 2026</p>
-    <div class="footer-contact">
-      <p>Frågor? Kontakta oss</p>
-    </div>
-    <p class="footer-hashtag">@saraochjoakim2026 &nbsp;|&nbsp; #vårdag</p>
   </footer>
 
   <!-- Enhanced Script -->
@@ -1758,56 +1576,24 @@ Festlokalen ligger i ett gammalt stall och golvet är därför bitvis ojämnt oc
     (function() {
       'use strict';
 
-      // === COUNTDOWN WITH FLIP ANIMATION ===
-      var weddingDate = new Date('2026-10-10T13:00:00');
-      var prevValues = { days: '', hours: '', mins: '', secs: '' };
-
-      function updateCountdown() {
-        var now = new Date();
-        var diff = weddingDate - now;
-
-        if (diff <= 0) {
-          document.getElementById('cd-days').textContent = '0';
-          document.getElementById('cd-hours').textContent = '0';
-          document.getElementById('cd-mins').textContent = '0';
-          document.getElementById('cd-secs').textContent = '0';
-          return;
-        }
-
-        var days = String(Math.floor(diff / (1000 * 60 * 60 * 24)));
-        var hours = String(Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60))).padStart(2, '0');
-        var mins = String(Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60))).padStart(2, '0');
-        var secs = String(Math.floor((diff % (1000 * 60)) / 1000)).padStart(2, '0');
-
-        var ids = { days: 'cd-days', hours: 'cd-hours', mins: 'cd-mins', secs: 'cd-secs' };
-        var vals = { days: days, hours: hours, mins: mins, secs: secs };
-
-        Object.keys(vals).forEach(function(key) {
-          var el = document.getElementById(ids[key]);
-          if (el && vals[key] !== prevValues[key]) {
-            el.textContent = vals[key];
-            el.classList.remove('flip');
-            void el.offsetWidth;
-            el.classList.add('flip');
-          }
-        });
-        prevValues = vals;
-      }
-
-      updateCountdown();
-      setInterval(updateCountdown, 1000);
-
       // === HAMBURGER MENU ===
       var navEl = document.querySelector('nav');
-      document.querySelector('.nav-hamburger').addEventListener('click', function(e) {
-        e.stopPropagation();
-        navEl.classList.toggle('nav-open');
-      });
-      document.querySelectorAll('.nav-links a').forEach(function(link) {
-        link.addEventListener('click', function() { navEl.classList.remove('nav-open'); });
+      var menu = document.querySelector('.nav-hamburger');
+      function setMenu(open) {
+        navEl.classList.toggle('nav-open', open);
+        menu.setAttribute('aria-expanded', String(open));
+      }
+      menu.addEventListener('click', function() {
+        setMenu(!navEl.classList.contains('nav-open'));
       });
       document.addEventListener('click', function(e) {
-        if (!navEl.contains(e.target)) navEl.classList.remove('nav-open');
+        if (!navEl.contains(e.target) || e.target.closest('a')) setMenu(false);
+      });
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && navEl.classList.contains('nav-open')) {
+          setMenu(false);
+          menu.focus();
+        }
       });
 
       // === NAV SHRINK + SCROLL PROGRESS ===
@@ -1856,7 +1642,7 @@ Festlokalen ligger i ett gammalt stall och golvet är därför bitvis ojämnt oc
       }
 
       // === 3D PHOTO TILT (desktop only) ===
-      if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      if (window.matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)').matches) {
         var heroRight = document.querySelector('.hero-right');
         var archPhoto = document.querySelector('.arch-photo');
         if (heroRight && archPhoto) {
@@ -1871,28 +1657,7 @@ Festlokalen ligger i ett gammalt stall och golvet är därför bitvis ojämnt oc
           });
         }
 
-        // === MAGNETIC BUTTONS (desktop only) ===
-        document.querySelectorAll('nav a.btn-nav, a.btn-osa').forEach(function(btn) {
-          btn.addEventListener('mousemove', function(e) {
-            var rect = btn.getBoundingClientRect();
-            var x = e.clientX - rect.left - rect.width / 2;
-            var y = e.clientY - rect.top - rect.height / 2;
-            btn.style.translate = (x * 0.15) + 'px ' + (y * 0.15) + 'px';
-          });
-          btn.addEventListener('mouseleave', function() {
-            btn.style.translate = '';
-          });
-        });
       }
-
-      // === ENTRANCE LOADER ===
-      setTimeout(function() {
-        var entrance = document.getElementById('entrance');
-        if (entrance) {
-          entrance.classList.add('fade-out');
-          setTimeout(function() { entrance.remove(); }, 900);
-        }
-      }, 2600);
 
     })();
   </script>
